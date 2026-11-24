@@ -4721,6 +4721,24 @@
       </version>
     </versions>
   </app>
+  <app keywords="fx20,fx3g2,usb3vision,u3v" req_capabilities_v2="fx3g2">
+    <name>USB3 Vision</name>
+    <id>mtb-example-fx20-usb3vision-4k-camera</id>
+    <category>Peripherals</category>
+    <uri>https://github.com/Infineon/mtb-example-fx20-usb3vision-4k-camera</uri>
+    <description><![CDATA[This code example demonstrates the implementation of a USB3 Vision 4k device streaming image data using Infineon's EZ-USB&#8482; FX20 device.
+    <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-fx20-usb3vision-4k-camera/blob/master/README.md">README on GitHub</a>.]]></description>
+    <versions>
+      <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+        <num>latest 1.X</num>
+        <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+        <num>1.0.0 release</num>
+        <commit>release-v1.0.0</commit>
+      </version>
+    </versions>
+  </app>
   <app keywords="fx20,fx3g2,smif,xip" req_capabilities_v2="fx3g2">
     <name>SMIF XIP</name>
     <id>mtb-example-fx20-smif-xip</id>
