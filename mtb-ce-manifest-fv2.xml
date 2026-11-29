@@ -1173,7 +1173,7 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-pdl-xmc7000-gpio-pins/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>switch led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="[bsp_gen5] [kit_xmc72_evk,kit_xmc71_evk_lite_v1,kit_xmc72_evk_mur_43439m2">
+      <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="[bsp_gen5] [kit_xmc72_evk,kit_xmc71_evk_lite_v1,kit_xmc72_evk_mur_43439m2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
@@ -1277,7 +1277,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="systick,timer,toggle,led,mtb-flow" req_capabilities_v2="led kit_xmc72_evk,kit_xmc71_evk_lite_v1,kit_xmc71_evk_lite_v2,kit_xmc72_mur_43439m2]">
+  <app keywords="systick,timer,toggle,led,mtb-flow" req_capabilities_v2="led [kit_xmc72_evk,kit_xmc71_evk_lite_v1,kit_xmc71_evk_lite_v2,kit_xmc72_mur_43439m2]">
     <name>Toggle LED with SysTick Timer</name>
     <id>mtb-example-pdl-xmc7000-systick-led</id>
     <category>Peripherals</category>
@@ -3526,11 +3526,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-btstack-freertos-battery-server/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>bt led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.0.0" tools_max_version="1.9.9" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4] cy8ckit_062s2_43012,cy8cproto_062_4343w,cy8ceval_062s2_lai_4373m2,cy8ceval_062s2_mur_43439m2,cy8cproto_062s3_4343w,cy8ckit_062_ble,cy8cproto_063_ble,cyble_416045_eval,cy8ceval_062s2_cyw43022cub">
+      <version flow_version="2.0" tools_min_version="3.0.0" tools_max_version="1.9.9" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4] [cy8ckit_062s2_43012,cy8cproto_062_4343w,cy8ceval_062s2_lai_4373m2,cy8ceval_062s2_mur_43439m2,cy8cproto_062s3_4343w,cy8ckit_062_ble,cy8cproto_063_ble,cyble_416045_eval,cy8ceval_062s2_cyw43022cub]">
         <num>Latest 6.X release</num>
         <commit>latest-v6.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.0.0" tools_max_version="1.9.9" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4] cy8ckit_062s2_43012,cy8cproto_062_4343w,cy8ceval_062s2_lai_4373m2,cy8ceval_062s2_mur_43439m2,cy8cproto_062s3_4343w,cy8ckit_062_ble,cy8cproto_063_ble,cyble_416045_eval,cy8ceval_062s2_cyw43022cub">
+      <version flow_version="2.0" tools_min_version="3.0.0" tools_max_version="1.9.9" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4] [cy8ckit_062s2_43012,cy8cproto_062_4343w,cy8ceval_062s2_lai_4373m2,cy8ceval_062s2_mur_43439m2,cy8cproto_062s3_4343w,cy8ckit_062_ble,cy8cproto_063_ble,cyble_416045_eval,cy8ceval_062s2_cyw43022cub]">
         <num>6.0.0 release</num>
         <commit>release-v6.0.0</commit>
       </version>
@@ -11887,10 +11887,14 @@
         <commit>latest-v2.X</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4] [cy8ckit_041_41xx]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4] [cy8ckit_041_41xx]">
         <num>2.1.0 release</num>
         <commit>release-v2.1.0</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.0.0" req_capabilities_per_version="bsp_gen4">
+      <version flow_version="2.0" tools_min_version="3.0.0" req_capabilities_per_version_v2="[bsp_gen4] [cy8ckit_041_41xx]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -17344,6 +17348,10 @@
         <commit>latest-v1.X</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen4] [cy8ckit_062s2_ai]">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen4] [cy8ckit_062s2_ai]">
         <num>1.1.0 release</num>
         <commit>release-v1.1.0</commit>
       </version>
@@ -17400,6 +17408,10 @@
       <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen5] [cy8ckit_062s2_ai]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen5] [cy8ckit_062s2_ai]">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen5] [cy8ckit_062s2_ai]">
         <num>1.1.0 release</num>
@@ -17657,11 +17669,11 @@
         <num>3.1.4 release</num>
         <commit>release-v3.1.4</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.0.0" req_capabilities_per_version_v2="bsp_gen4,psoc6">
+      <version flow_version="2.0" tools_min_version="3.0.0" req_capabilities_per_version_v2="[bsp_gen4,psoc6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.0.0" req_capabilities_per_version_v2="bsp_gen4,psoc6">
+      <version flow_version="2.0" tools_min_version="3.0.0" req_capabilities_per_version_v2="[bsp_gen4,psoc6]">
         <num>1.2.0 release</num>
         <commit>release-v1.2.0</commit>
       </version>
@@ -18949,9 +18961,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce239718-safety-core-test/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.2.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4] [cy8cproto_062s2_43439,cy8cproto_062_4343w,cy8ckit_062s2_43012,cy8ceval_062s2,cy8ceval_062s2_lai_4373m2,cy8ceval_062s2_mur_43439m2,cy8ceval_062s2_lai_43439m2,cy8ceval_062s2_mur_4373em2,cy8ceval_062s2_mur_4373m2,cy8ceval_062s2_cyw43022cub,cy8cproto_062s3_4343w,kit_xmc72_evk,kit_xmc72_evk_mur_43439m2,cy8ckit_062_ble,cy8ckit_062_wifi_bt,cy8cproto_063_ble,cy8ckit_062s4,cyw9p62s1_43012evb_01,cyw9p62s1_43438evb_01,cy8ckit_064b0s2_4343w,kit_xmc71_evk_lite_v1]">
+      <version flow_version="2.0" tools_min_version="3.2.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4] [cy8cproto_062s2_43439,cy8cproto_062_4343w,cy8ckit_062s2_43012,cy8ceval_062s2,cy8ceval_062s2_lai_4373m2,cy8ceval_062s2_mur_43439m2,cy8ceval_062s2_lai_43439m2,cy8ceval_062s2_mur_4373em2,cy8ceval_062s2_mur_4373m2,cy8ceval_062s2_cyw43022cub,cy8cproto_062s3_4343w,kit_xmc72_evk_mur_43439m2,cy8ckit_062_ble,cy8ckit_062_wifi_bt,cy8cproto_063_ble,cy8ckit_062s4,cyw9p62s1_43012evb_01,cyw9p62s1_43438evb_01,cy8ckit_064b0s2_4343w,kit_xmc71_evk_lite_v1]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.2.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4] [cy8cproto_062s2_43439,cy8cproto_062_4343w,cy8ckit_062s2_43012,cy8ceval_062s2,cy8ceval_062s2_lai_4373m2,cy8ceval_062s2_mur_43439m2,cy8ceval_062s2_lai_43439m2,cy8ceval_062s2_mur_4373em2,cy8ceval_062s2_mur_4373m2,cy8ceval_062s2_cyw43022cub,cy8cproto_062s3_4343w,kit_xmc72_evk_mur_43439m2,cy8ckit_062_ble,cy8ckit_062_wifi_bt,cy8cproto_063_ble,cy8ckit_062s4,cyw9p62s1_43012evb_01,cyw9p62s1_43438evb_01,cy8ckit_064b0s2_4343w,kit_xmc71_evk_lite_v1]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.2.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4] [cy8cproto_062s2_43439,cy8cproto_062_4343w,cy8ckit_062s2_43012,cy8ceval_062s2,cy8ceval_062s2_lai_4373m2,cy8ceval_062s2_mur_43439m2,cy8ceval_062s2_lai_43439m2,cy8ceval_062s2_mur_4373em2,cy8ceval_062s2_mur_4373m2,cy8ceval_062s2_cyw43022cub,cy8cproto_062s3_4343w,kit_xmc72_evk,kit_xmc72_evk_mur_43439m2,cy8ckit_062_ble,cy8ckit_062_wifi_bt,cy8cproto_063_ble,cy8ckit_062s4,cyw9p62s1_43012evb_01,cyw9p62s1_43438evb_01,cy8ckit_064b0s2_4343w,kit_xmc71_evk_lite_v1]">
         <num>2.2.0 release</num>
@@ -20903,7 +20919,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="motor,demo,mtb-flow" req_capabilities_v2="[kit_xmc7200_dc_v1,kit_psc3m5_cc2,kit_psc3m5_2go,kit_traveo_t2g_b_h_mc1]">
+  <app keywords="motor,demo,mtb-flow" req_capabilities_v2="[kit_xmc7200_dc_v1,kit_psc3m5_cc2,kit_psc3m5_2go,kit_traveo_t2g_b_h_mc1,kit_psc3m6_cc2]">
     <name>MOTOR DEMO</name>
     <id>mtb-example-ce240614-motor-control-solutions</id>
     <category>Motor Control</category>
@@ -20915,6 +20931,10 @@
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
         <num>2.2.0 release</num>
@@ -22194,11 +22214,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240707-pwm-dual-compare-capture/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.1.0 release</num>
         <commit>release-v1.1.0</commit>
       </version>
@@ -22359,10 +22379,10 @@
       </version>
     </versions>
   </app>
-  <app keywords="motif,pwm,motor,mtb-flow" req_capabilities_v2="[kit_psc3m5_evk,kit_psc3m5_cc1,kit_psc3m5_cc2,kit_psc3m6_eval]">
-    <name>MOTIF Stand alone MCP mode</name>
+  <app keywords="motif,pwm,motor,mtb-flow" req_capabilities_v2="[kit_psc3m5_evk,kit_psc3m5_cc1,kit_psc3m5_cc2,kit_psc3m6_eval,kit_psc3m6_cc2]">
+    <name>Open-loop block commutation</name>
     <id>mtb-example-ce239856-motif-stand-alone-mcp-mode</id>
-    <category>Peripherals</category>
+    <category>Motor Control</category>
     <uri>https://github.com/Infineon/mtb-example-ce239856-motif-stand-alone-mcp-mode</uri>
     <description><![CDATA[This code example demonstrates the MOTIF in standalone multi-channel mode. MOTIF is configured to generate the High side modulated PWM, and low side is completely ON.
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce239856-motif-stand-alone-mcp-mode/blob/master/README.md">README on GitHub</a>.]]></description>
@@ -22371,6 +22391,10 @@
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
         <num>1.2.0 release</num>
@@ -22386,10 +22410,10 @@
       </version>
     </versions>
   </app>
-  <app keywords="cordic,svpwm,mtb-flow" req_capabilities_v2="[kit_psc3m5_evk,kit_psc3m5_cc1,kit_psc3m5_cc2,kit_psc3m6_eval]">
-    <name>SVPWM using CORDIC</name>
+  <app keywords="cordic,svpwm,mtb-flow" req_capabilities_v2="[kit_psc3m5_evk,kit_psc3m5_cc1,kit_psc3m5_cc2,kit_psc3m6_eval,kit_psc3m6_cc2]">
+    <name>Open-loop sine commutation</name>
     <id>mtb-example-ce239835-cordic-svpwm</id>
-    <category>Peripherals</category>
+    <category>Motor Control</category>
     <uri>https://github.com/Infineon/mtb-example-ce239835-cordic-svpwm</uri>
     <description><![CDATA[This code example demonstrates the SVPWM technique using CORDIC IP on PSOC&#8482; Control C3 MCU devices. SVPWM is widley used modulation technique in motor control application.
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce239835-cordic-svpwm/blob/master/README.md">README on GitHub</a>.]]></description>
@@ -22398,6 +22422,10 @@
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6]">
         <num>1.2.0 release</num>
@@ -22480,6 +22508,14 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240517-rtc-basics/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>rtc uart</req_capabilities>
     <versions>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5]">
+        <num>Latest 2.X release</num>
+        <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5]">
+        <num>2.0.0 release</num>
+        <commit>release-v2.0.0</commit>
+      </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen4]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
@@ -22503,6 +22539,14 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240527-rtc-periodic-wakeup/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>low_power rtc uart</req_capabilities>
     <versions>
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5]">
+        <num>Latest 2.X release</num>
+        <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5]">
+        <num>2.0.0 release</num>
+        <commit>release-v2.0.0</commit>
+      </version>
       <version flow_version="2.0" tools_min_version="3.3.0" req_capabilities_per_version_v2="[bsp_gen4]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
@@ -22615,6 +22659,14 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce240257-lpcomp-wakeup/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>led lpcomp uart</req_capabilities>
     <versions>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen4]">
+        <num>Latest 2.X release</num>
+        <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen4]">
+        <num>2.0.0 release</num>
+        <commit>release-v2.0.0</commit>
+      </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen4]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
@@ -22750,11 +22802,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce239854-hppass-csg/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>adc led uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -22813,6 +22865,10 @@
         <commit>latest-v2.X</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5]">
+        <num>2.1.0 release</num>
+        <commit>release-v2.1.0</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -22866,11 +22922,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce238778-tcpwm-2counters/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>led uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -22955,11 +23011,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce240721-tcpwm-counter/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -23009,11 +23065,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce240081-pwm-dt-6channels/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -23036,11 +23092,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce240370-pwm-dt-center-aligned-6channels/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -23113,9 +23169,13 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce239531-non-secure-template/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>cat1b led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.3.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.3.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.3.0" req_capabilities_per_version_v2="[bsp_gen6]">
+        <num>1.0.2 release</num>
+        <commit>release-v1.0.2</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.3.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
         <num>1.0.1 release</num>
@@ -23136,11 +23196,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce239794-security-aware-gpio/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>gpio uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -23163,11 +23223,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce239485-memory-isolation/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -23302,11 +23362,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce240822-ipc/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>cat1b led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -23320,7 +23380,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="motor,mtb-flow" req_capabilities_v2="[kit_psc3m5_cc2, kit_psc3m5_2go]">
+  <app keywords="motor,mtb-flow" req_capabilities_v2="[kit_psc3m5_cc2, kit_psc3m5_2go,kit_psc3m6_cc2]">
     <name>PMSM FOC SL with 1-shunt</name>
     <id>mtb-example-ce240312-foc-sl-1-shunt</id>
     <category>Motor Control</category>
@@ -23332,6 +23392,10 @@
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
         <num>2.2.0 release</num>
@@ -23374,7 +23438,26 @@
       </version>
     </versions>
   </app>
-  <app keywords="motor,mtb-flow" req_capabilities_v2="[kit_psc3m5_cc2]">
+  <app keywords="motor,mtb-flow" req_capabilities_v2="[kit_psc3m6_cc2]">
+    <name>QUAD MOTOR DEMO</name>
+    <id>mtb-example-ce243575-quad-motor-control</id>
+    <category>Motor Control</category>
+    <uri>https://github.com/Infineon/mtb-example-ce243575-quad-motor-control</uri>
+    <description><![CDATA[This code example demonstrates QUAD sensorless FOC using the Infineon's PSOC&#8482; Control C3 MCU devices.
+    <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce243575-quad-motor-control/blob/master/README.md">README on GitHub</a>.]]></description>
+    <req_capabilities>cat1b led</req_capabilities>
+    <versions>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
+        <num>Latest 1.X release</num>
+        <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
+        <num>1.0.0 release</num>
+        <commit>release-v1.0.0</commit>
+      </version>
+    </versions>
+  </app>
+  <app keywords="motor,mtb-flow" req_capabilities_v2="[kit_psc3m5_cc2,kit_psc3m6_cc2]">
     <name>MOTIF Hall sensor</name>
     <id>mtb-example-ce240615-motif-3-hall-sensor-mode</id>
     <category>Motor Control</category>
@@ -23388,12 +23471,16 @@
         <commit>latest-v1.X</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
+        <num>1.1.0 release</num>
+        <commit>release-v1.1.0</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
     </versions>
   </app>
-  <app keywords="motor,mtb-flow" req_capabilities_v2="[kit_psc3m5_cc2, ref_80vdc_3_5_kw_ope2]">
+  <app keywords="motor,mtb-flow" req_capabilities_v2="[kit_psc3m5_cc2,ref_80vdc_3_5_kw_ope2,kit_psc3m6_cc2]">
     <name>PMSM FOC SL with 3-shunt</name>
     <id>mtb-example-ce240243-foc-3-shunt</id>
     <category>Motor Control</category>
@@ -23405,6 +23492,10 @@
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
         <num>Latest 3.X release</num>
         <commit>latest-v3.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
+        <num>3.4.0 release</num>
+        <commit>release-v3.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
         <num>3.3.0 release</num>
@@ -23451,11 +23542,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce240483-pccm-buck-multi-instance/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>adc led uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -23480,11 +23571,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce240553-vcm-buck-multi-instance/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>adc led uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -23509,11 +23600,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce241298-pccm-buck-multi-phase/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>adc led uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
@@ -23530,11 +23621,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce241297-vcm-buck-multi-phase/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>adc led uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
@@ -23584,6 +23675,14 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce240679-live-fwu/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>cat1b led</req_capabilities>
     <versions>
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen4]">
+        <num>Latest 2.X release</num>
+        <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen4]">
+        <num>2.0.0 release</num>
+        <commit>release-v2.0.0</commit>
+      </version>
       <version flow_version="2.0" tools_min_version="3.3.0" req_capabilities_per_version_v2="[bsp_gen4]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
@@ -23607,6 +23706,14 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce240598-otw-fwu/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>cat1b led</req_capabilities>
     <versions>
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+        <num>Latest 2.X release</num>
+        <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+        <num>2.0.0 release</num>
+        <commit>release-v2.0.0</commit>
+      </version>
       <version flow_version="2.0" tools_min_version="3.3.0" req_capabilities_per_version_v2="[bsp_gen4]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
@@ -23630,6 +23737,14 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce240782-fwu-bootrom-dfu/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>cat1b led</req_capabilities>
     <versions>
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen4]">
+        <num>Latest 2.X release</num>
+        <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen4]">
+        <num>2.0.0 release</num>
+        <commit>release-v2.0.0</commit>
+      </version>
       <version flow_version="2.0" tools_min_version="3.3.0" req_capabilities_per_version_v2="[bsp_gen4]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
@@ -23649,11 +23764,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce240783-secureboot/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>cat1b led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -23684,11 +23799,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce239976-oob-demo/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>adc cat1b led uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -23734,11 +23849,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-psoc-control-edge-protect-bootloader/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>cat1b led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.2.0 release</num>
         <commit>release-v1.2.0</commit>
       </version>
@@ -24535,11 +24650,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241088-safety-uart-loopback-test/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart smart_io</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -24628,11 +24743,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241079-safety-analog-test/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -24659,11 +24774,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241110-safety-cordic-test/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -24686,11 +24801,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241090-safety-i2c-test/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart i2c</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
@@ -24705,11 +24820,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241089-safety-spi-loopback-test/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart spi smart_io</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -24732,11 +24847,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241084-safety-communication-test/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>cat1b uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -24763,11 +24878,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241085-safety-canfd-test/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart can</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -25022,11 +25137,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241396-safety-ecc-test/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -25049,11 +25164,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241113-safety-motif-test/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
       </version>
@@ -25138,16 +25253,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="mcwdt,mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="mcwdt,mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Multi-Counter Watchdog timer</name>
     <id>mtb-example-psoc-edge-mcwdt</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-mcwdt</uri>
     <description><![CDATA[This code example explains how to set up a multi-counter watchdog timer (MCWDT) using the MCWDT PDL resource to measure the timing between events in free-running mode on PSOC&#8482; Edge MCU. <br> The application configures a 32-bit free-running counter using two 16-bit counters of the MCWDT. <br> Many applications require measuring the time gap between different events in a system for timekeeping or debugging. In this example, the time gap between successive user button press events is measured in seconds and displayed on a UART terminal.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-mcwdt/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.2.0 release</num>
@@ -25163,16 +25282,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="wdt,mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="wdt,mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Watchdog Timer</name>
     <id>mtb-example-psoc-edge-wdt</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-wdt</uri>
     <description><![CDATA[This example explains how to set up a Watchdog Timer (WDT) using the WDT PDL drivers. The WDT resets the device if it is not serviced or "kicked" within the configured timeout interval. This helps in recovering the program from an unintended lock up.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-wdt/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.2.0 release</num>
@@ -25188,16 +25311,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="pwm,dt,mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="pwm,dt,mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge PWM Dead Time</name>
     <id>mtb-example-psoc-edge-pwm-dt</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-pwm-dt</uri>
     <description><![CDATA[This code example shows TCPWM dead-time mode function. PWM line and PWM COMPL pins output the 1-kHz frequency wave and 1-kHz frequency wave with PWM leftalign 250 us in PWM dead-time mode.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-pwm-dt/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.1.0 release</num>
+        <commit>release-v2.1.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.0.1 release</num>
@@ -25259,16 +25386,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="ipc,semaphore,mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="ipc,semaphore,mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge IPC Semaphore</name>
     <id>mtb-example-psoc-edge-ipc-sema</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-ipc-sema</uri>
     <description><![CDATA[This code example demonstrates how to use the inter-processor communication (IPC) PDL (Peripheral Driver Library) driver to implement a semaphore in PSOC&#8482; Edge MCU. The semaphore is used as a lock to control access to a resource shared by the CPUs and synchronize the initialization instructions.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-ipc-sema/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
         <num>2.1.1 release</num>
@@ -25313,16 +25444,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="usb, cdc, echo, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="usb, cdc, echo, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge emUSB-device CDC Echo</name>
     <id>mtb-example-psoc-edge-usb-device-cdc-echo</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-usb-device-cdc-echo</uri>
     <description><![CDATA[This example shows how to use the Segger emUSB Device middleware to set up the USB block in PSOC&#8482; MCU for the Communication Device Class (CDC). Once configured for CDC, the PSOC&#8482; MCU device gets enumerated as a virtual COM port, which can be read and written by a terminal emulator program on a PC.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-usb-device-cdc-echo/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
         <num>2.2.0 release</num>
@@ -25338,16 +25473,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="emusb, hid, mouse, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="emusb, hid, mouse, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge emUSB-device HID Mouse</name>
     <id>mtb-example-psoc-edge-usb-device-hid-mouse</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-usb-device-hid-mouse</uri>
     <description><![CDATA[This example shows how to use Segger's emUSB-Device middleware to set up the USB block in PSOC&#8482; Edge MCU for the Human Interface Device (HID) class. Once configured for HID, the MCU device gets enumerated as a 3-button mouse.After the device enumerates, the firmware moves the mouse cursor on your computer from the right to the left, and vice-versa.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-usb-device-hid-mouse/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.1.0 release</num>
@@ -25359,16 +25498,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="emusb, device, hid, generic, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="emusb, device, hid, generic, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge emUSB-device HID Generic</name>
     <id>mtb-example-psoc-edge-usb-device-hid-generic</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-usb-device-hid-generic</uri>
     <description><![CDATA[This code example demonstrates the usage of the emUSB device middleware stack to configure the USB block in PSOC&#8482; Edge MCU as a generic Human Interface Device (HID). It takes help from an external HID software tool to send in the generic HID inputs which it then relays back.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-usb-device-hid-generic/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
         <num>2.1.0 release</num>
@@ -25384,16 +25527,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="sensor, hub, imu, aquisition, fusion, orientation, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="sensor, hub, imu, aquisition, fusion, orientation, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Sensor Hub IMU</name>
     <id>mtb-example-psoc-edge-sensor-hub-imu</id>
     <category>Sensing</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-sensor-hub-imu</uri>
     <description><![CDATA[This code example demonstrates how to collect raw data from onboard sensors on a PSOC&#8482; Edge Kit. The program utilizes the Arm&#174; CM33 CPU to gather data at a rate of 100 Hz and then transmit it via UART to an external device. With this example, users can quickly get started with the Sensor Hub Data Acquisition and gain insight into how to collect and process data from various sensors in real-time.<br><br>The user may optionally enable sensor fusion functionality for fusing the 6 axis sensor data using BSXlite sensor fusion library to compute the Euler angles and Quaternion vectors. With this extended use case, users can gain insight into how to process and fuse data from accelerometer and gyroscope sensors in real-time.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-sensor-hub-imu/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.2.0 release</num>
@@ -25448,6 +25595,10 @@
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>2.3.0 release</num>
@@ -25513,16 +25664,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="cryptography, sha, security, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="cryptography, sha, security, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge cryptography SHA-256 demonstration</name>
     <id>mtb-example-psoc-edge-crypto-sha</id>
     <category>Security</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-crypto-sha</uri>
     <description><![CDATA[This code example demonstrates how to generate a 32-byte hash value or message digest for an arbitrary user input message with the SHA-256 algorithm using the cryptographic hardware block in PSOC&#8482; Edge MCU. This code example further demonstrates any change in the message results in a unique hash value for the message. The hash value generated for the message is displayed on the UART terminal emulator.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-crypto-sha/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.2.0 release</num>
@@ -25538,16 +25693,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="cryptography, aes, security, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="cryptography, aes, security, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge cryptography AES demonstration</name>
     <id>mtb-example-psoc-edge-crypto-aes</id>
     <category>Security</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-crypto-aes</uri>
     <description><![CDATA[This code example encrypts and decrypts user input data using the AES algorithm with a 128-bit key. The encrypted and decrypted data is displayed on the UART terminal emulator.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-crypto-aes/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.1.0 release</num>
+        <commit>release-v2.1.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.0.1 release</num>
@@ -25559,16 +25718,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="mbedtls, psa, crypto, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="mbedtls, psa, crypto, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge MBEDTLS PSA Crypto</name>
     <id>mtb-example-psoc-edge-psa-crypto</id>
     <category>Security</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-psa-crypto</uri>
     <description><![CDATA[This code example shows how to use PSA APIs from mbedtls library for cryptographic operations on PSOC&#8482; Edge MCU.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-psa-crypto/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.1.0 release</num>
@@ -25659,16 +25822,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="emusb, device, audio, recorder, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="emusb, device, audio, recorder, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge emUSB-Device Audio Recorder</name>
     <id>mtb-example-psoc-edge-usb-device-audio-recorder</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-usb-device-audio-recorder</uri>
     <description><![CDATA[This example demonstrates how to implement an audio recorder application by setting up the USB block of PSOC&#8482; Edge MCU as a USB audio class device using the Segger's emUSB-Device middleware.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-usb-device-audio-recorder/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse846_eval_epc2]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai]">
         <num>2.3.0 release</num>
@@ -25688,16 +25855,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="emusb, host, cdc, echo, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="emusb, host, cdc, echo, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge emUSB-Host CDC Echo</name>
     <id>mtb-example-psoc-edge-usb-host-cdc-echo</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-usb-host-cdc-echo</uri>
     <description><![CDATA[This code example shows how to set up the USB block in PSOC&#8482; Edge MCU as a communication device class (CDC) Host using the emUSB-Host middleware. It implements echo functionality from the host side and requires a USB device configured to echo the CDC signals back to the host.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-usb-host-cdc-echo/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.1.0 release</num>
@@ -25709,7 +25880,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="mtb-flow,tcp,secure,client,ethernet" req_capabilities_v2="ethernet led uart pse8xxgp">
+  <app keywords="mtb-flow,tcp,secure,client,ethernet" req_capabilities_v2="ethernet led uart [pse8xxgp,pse8x6]">
     <name>PSOC Edge Ethernet Secure TCP Client</name>
     <id>mtb-example-psoc-edge-ethernet-secure-tcp-client</id>
     <category>Peripherals</category>
@@ -25720,9 +25891,13 @@
     This code example makes use of the lwIP open-source TCP/IP stack. Creating a project from this template will cause lwIP to be downloaded on your computer. It is your responsibility to understand and accept the lwIP license. <br><br>Creating a project from this template will cause Mbed TLS to be downloaded on your computer. It is your responsibility to understand and accept the Mbed TLS license and regional use restrictions (including abiding by all applicable export control laws).]]></description>
     <req_capabilities>ethernet led uart pse8xxgp</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2, kit_pse846_eval_epc2]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2]">
         <num>1.2.0 release</num>
@@ -25738,7 +25913,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="mtb-flow,tcp,secure,server,ethernet" req_capabilities_v2="ethernet uart switch pse8xxgp">
+  <app keywords="mtb-flow,tcp,secure,server,ethernet" req_capabilities_v2="ethernet uart switch [pse8xxgp,pse8x6]">
     <name>PSOC Edge Ethernet Secure TCP Server</name>
     <id>mtb-example-psoc-edge-ethernet-secure-tcp-server</id>
     <category>Peripherals</category>
@@ -25749,9 +25924,13 @@
     This code example makes use of the lwIP open-source TCP/IP stack. Creating a project from this template will cause lwIP to be downloaded on your computer. It is your responsibility to understand and accept the lwIP license. <br><br>Creating a project from this template will cause Mbed TLS to be downloaded on your computer. It is your responsibility to understand and accept the Mbed TLS license and regional use restrictions (including abiding by all applicable export control laws).]]></description>
     <req_capabilities>ethernet uart switch pse8xxgp</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2, kit_pse846_eval_epc2]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2]">
         <num>1.2.0 release</num>
@@ -25796,16 +25975,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="gpio, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="gpio, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge GPIO Interrupt</name>
     <id>mtb-example-psoc-edge-gpio-interrupt</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-gpio-interrupt</uri>
     <description><![CDATA[This code example demonstrates the use of a GPIO configured as an input pin to generate interrupts on PSOC&#8482; Edge MCU. The GPIO signal interrupts the CPU and executes a user-defined interrupt service routine (ISR). The GPIO interrupt acts as a wakeup source to wake the CPU from deepsleep.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-gpio-interrupt/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.1.0 release</num>
@@ -25817,16 +26000,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="pwm, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="pwm, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge PWM Square Wave</name>
     <id>mtb-example-psoc-edge-pwm-square-wave</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-pwm-square-wave</uri>
     <description><![CDATA[This code example generates a square wave using the PWM driver. An LED connected to the PWM output pin blinks at 2 Hz.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-pwm-square-wave/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.2.1 release</num>
@@ -25896,16 +26083,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="uart, dma, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="uart, dma, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge UART transmit and receive with DMA</name>
     <id>mtb-example-psoc-edge-uart-transmit-receive-dma</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-uart-transmit-receive-dma</uri>
     <description><![CDATA[This code example demonstrates the UART transmit and receive operation in PSOC&#8482; Edge MCU using DMA. The application uses a serial terminal to read data and echoes what is received. UART is configured to perform both transmit and receive operations.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-uart-transmit-receive-dma/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.3.1 release</num>
@@ -25995,16 +26186,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, ble, multibeacon, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, ble, multibeacon, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE Multi Beacon</name>
     <id>mtb-example-psoc-edge-btstack-multi-beacon</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-multi-beacon</uri>
     <description><![CDATA[This code example demonstrates the implementation of a beacon which advertises Eddystone and iBeacon UUID data using the Infineon PSOC&#8482; Edge MCU with AIROC&#8482; CYW55513 and ModusToolbox&#8482; software environment.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-multi-beacon/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
         <num>2.2.0 release</num>
@@ -26045,16 +26240,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, ble, HFP, audio, gateway, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, ble, HFP, audio, gateway, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE HFP Audio Gateway</name>
     <id>mtb-example-psoc-edge-btstack-hfp-ag</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-hfp-ag</uri>
     <description><![CDATA[This application demonstrates a hands-free profile (HFP) audio gateway (AG) using the AIROC&#8482; Bluetooth&#174; stack. The application runs on the PSOC&#8482; Edge E84 Evaluation Kit and appears as an HFP audio gateway device. A remote hands-free (HF) device, such as a Bluetooth&#174; headset or car kit, can connect to it for call control and audio streaming.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-hfp-ag/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
         <num>1.2.0 release</num>
@@ -26070,16 +26269,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, ble, HFP, HF, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, ble, HFP, HF, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth HFP Hands Free</name>
     <id>mtb-example-psoc-edge-btstack-hfp-hf</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-hfp-hf</uri>
     <description><![CDATA[This application demonstrates a hands-free profile (HFP) Hands-Free (HF) using the AIROC&#8482; Bluetooth&#174; stack. The application runs on the PSOC&#8482; Edge E84 Evaluation Kit and as an HF device. A remote mobile device can connect to it, allowing call controls.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-hfp-hf/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>1.1.1 release</num>
@@ -26095,16 +26298,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, ble, gatt, caching, server, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, ble, gatt, caching, server, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE GATT Caching Server</name>
     <id>mtb-example-psoc-edge-btstack-gatt-caching-server</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-gatt-caching-server</uri>
     <description><![CDATA[This code example demonstrates the use of a dynamic Bluetooth&#174; Low Energy system using a custom caching mechanism between a Bluetooth&#174; LE Server and Bluetooth&#174; LE Client. The project showcases how a server can add or remove services at runtime, send Service Changed Indications, and maintain synchronization with a connected client through the GATT Database Hash characteristics.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-gatt-caching-server/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>1.1.0 release</num>
@@ -26116,16 +26323,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, ble, gatt, caching, client, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, ble, gatt, caching, client, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE GATT Caching Client</name>
     <id>mtb-example-psoc-edge-btstack-gatt-caching-client</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-gatt-caching-client</uri>
     <description><![CDATA[This code example demonstrates the use of a dynamic Bluetooth&#174; Low Energy system using a caching mechanism between a Bluetooth&#174; LE Server and Bluetooth&#174; LE Client. The project shows reliable Bluetooth&#174; LE interaction by combining hash-based validation, runtime database updates, and clear recovery from out-of-sync conditions. The client application works to detect changes, perform discovery when required, and maintain consistent operation. This creates a complete reference for building Bluetooth&#174; LE systems with evolving GATT structures.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-gatt-caching-client/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>1.1.0 release</num>
@@ -26137,16 +26348,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, EATT, server, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, EATT, server, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth EATT Server</name>
     <id>mtb-example-psoc-edge-btstack-eatt-server</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-eatt-server</uri>
     <description><![CDATA[This code example demonstrates a Bluetooth&#174; Enhanced ATT (EATT) Server using the AIROC&#8482; Bluetooth&#174; stack. The application runs on the PSOC&#8482; Edge E84 Evaluation Kit that provides temperature and motion sensor data to a connected EATT Client.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-eatt-server/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>1.1.0 release</num>
+        <commit>release-v1.1.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>1.0.0 release</num>
@@ -26154,16 +26369,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, EATT, client, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, EATT, client, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth EATT Client</name>
     <id>mtb-example-psoc-edge-btstack-eatt-client</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-eatt-client</uri>
     <description><![CDATA[This code example demonstrates a Bluetooth&#174; Enhanced Attribute protocol (EATT) Client using the AIROC&#8482; Bluetooth&#174; stack. The application runs on the PSOC&#8482; Edge E84 Evaluation Kit and connects to a remote EATT Server to read sensor data and receive notifications.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-eatt-client/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>1.1.0 release</num>
+        <commit>release-v1.1.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>1.0.0 release</num>
@@ -26200,7 +26419,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="i3c, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="i3c, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge I3C Controller</name>
     <id>mtb-example-psoc-edge-i3c-controller</id>
     <category>Peripherals</category>
@@ -26208,9 +26427,13 @@
     <description><![CDATA[This code example demonstrates the use of the I3C resource in controller mode using Arm&#174; Cortex&#174; M33 CPU on
     PSOC&#8482; Edge MCU. The I3C controller is configured to send command packets to the target.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-i3c-controller/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.1.1 release</num>
@@ -26226,7 +26449,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="i3c, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="i3c, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge I3C Target</name>
     <id>mtb-example-psoc-edge-i3c-target</id>
     <category>Peripherals</category>
@@ -26234,9 +26457,13 @@
     <description><![CDATA[This code example demonstrates the use of the I3C resource in target mode using Arm&#174; Cortex&#174; M33 CPU on
     PSOC&#8482; Edge MCU. The I3C target is configured to receive command packets from the controller.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-i3c-target/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.1.1 release</num>
@@ -26285,16 +26512,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="wifi, tcp, server, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="wifi, tcp, server, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Wi-Fi TCP Server</name>
     <id>mtb-example-psoc-edge-wifi-tcp-server</id>
     <category>Wi-Fi</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-wifi-tcp-server</uri>
     <description><![CDATA[This code example demonstrates the implementation of a TCP server with PSOC&#8482; Edge MCU with AIROC&#8482; CYW55513 Wi-Fi & Bluetooth&#174; combo chips. In this example, the TCP server establishes a connection with a TCP client.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-wifi-tcp-server/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.1.0 release</num>
@@ -26327,16 +26558,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="wifi, azure, iot, mqtt, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="wifi, azure, iot, mqtt, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Azure IOT</name>
     <id>mtb-example-psoc-edge-azure-iot</id>
     <category>Wi-Fi</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-azure-iot</uri>
     <description><![CDATA[This code example demonstrates connecting to the Azure IoT services using the Azure Software Development Kit (SDK) for Embedded C and Infineon's Wi-Fi connectivity SDK. This code example demonstrates features such as Internet of Things (IoT) Hub, Cloud to device (C2D), Telemetry, Methods, Device Twin, and Plug and Play (PnP).<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-azure-iot/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.2.0 release</num>
@@ -26352,16 +26587,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="freertos, posix, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="freertos, posix, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge FreeRTOS POSIX Demo</name>
     <id>mtb-example-psoc-edge-posix-freertos</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-posix-freertos</uri>
     <description><![CDATA[This code example demonstrates the usage of FreeRTOS-POSIX library for Infineon MCUs. FreeRTOS-POSIX implements a small subset of the POSIX threading API. This code example shows how to use the FreeRTOS-POSIX API in an RTOS application, making application developers familiar with POSIX APIs. This example demonstrates the usage of the following POSIX components: pthread, pthread_mutex, timer, mqueue<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-posix-freertos/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
         <num>2.2.0 release</num>
@@ -26377,16 +26616,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="wifi, udp, server, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="wifi, udp, server, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Wi-Fi UDP Server</name>
     <id>mtb-example-psoc-edge-wifi-udp-server</id>
     <category>Wi-Fi</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-wifi-udp-server</uri>
     <description><![CDATA[This code example demonstrates the implementation of a UDP Server running on PSOC&#8482; Edge MCU paired with AIROC&#8482; CYW55513 Wi-Fi & Bluetooth&#174; combo chips. In this example, the UDP server waits for the UDP client to establish the connection. Once the connection is established, the server allows the user to send the LED ON/OFF command to the UDP client through a button press and the client responds by sending an acknowledgement message to the server.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-wifi-udp-server/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.2.0 release</num>
@@ -26420,16 +26663,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="tcpwm, pwm, dualcompare, capture, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="tcpwm, pwm, dualcompare, capture, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge TCPWM in PWM mode with dual compare</name>
     <id>mtb-example-psoc-edge-pwm-dual-compare-capture</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-pwm-dual-compare-capture</uri>
     <description><![CDATA[This code example demonstrates the generation of asymmetric PWM signals using two compare registers available in the TCPWM block of the PSOC&#8482; Edge MCU devices. In comparison to the asymmetric PWM generated with only one compare function, this method employs two separate buffered compare values. This reduces the load on the CPU, as the CPU now only needs to update the compare value once per PWM cycle. The document discusses above mentioned advantages in the field-oriented control (FOC) application.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-pwm-dual-compare-capture/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.1.0 release</num>
@@ -26572,16 +26819,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="ble, periodic, sync, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="ble, periodic, sync, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE Periodic Sync</name>
     <id>mtb-example-psoc-edge-btstack-periodic-sync</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-periodic-sync</uri>
     <description><![CDATA[This code example demonstrates the implementation of a Bluetooth&#174; LE Periodic ADV Sync functionality using Arm&#174; Cortex&#174; M33 CPU on PSOC&#8482; Edge MCU.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-periodic-sync/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.1.0 release</num>
@@ -26597,16 +26848,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="ble, periodic, advertisement, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="ble, periodic, advertisement, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE Periodic Advertisement</name>
     <id>mtb-example-psoc-edge-btstack-periodic-adv</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-periodic-adv</uri>
     <description><![CDATA[This code example demonstrates the implementation of a Bluetooth&#174; LE Periodic advertiser functionality using Arm&#174; Cortex&#174; M33 CPU on PSOC&#8482; Edge MCU.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-periodic-adv/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.1.0 release</num>
@@ -26647,16 +26902,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, isoc, central, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, isoc, central, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE ISOC Central</name>
     <id>mtb-example-psoc-edge-btstack-isoc-central</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-isoc-central</uri>
     <description><![CDATA[This code example showcases the implementation of an ISOC (Isochronous) central interface using Bluetooth&#174; LE (Low Energy) on the PSOC&#8482; Edge E84 microcontroller with the AIROC&#8482; CYW55513, to establish a bidirectional data exchange with a peripheral device via an isochronous channel, enabling both transmission and reception of data.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-isoc-central/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.2.0 release</num>
@@ -26676,16 +26935,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, isoc, peripheral, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, isoc, peripheral, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE ISOC Peripheral</name>
     <id>mtb-example-psoc-edge-btstack-isoc-peripheral</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-isoc-peripheral</uri>
     <description><![CDATA[This code example showcases the implementation of an ISOC (Isochronous) peripheral interface using Bluetooth&#174; LE (Low Energy) on the PSOC&#8482; Edge E84 microcontroller with the AIROC&#8482; CYW55513, to establish a bidirectional data exchange with a central device via an isochronous channel, enabling both transmission and reception of data.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-isoc-peripheral/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.9.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.2.0 release</num>
@@ -26804,16 +27067,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="emusb, filesystem, freertos, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="emusb, filesystem, freertos, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge emUSB-device File system FreeRTOS</name>
     <id>mtb-example-psoc-edge-usb-device-msc-filesystem-freertos</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-usb-device-msc-filesystem-freertos</uri>
     <description><![CDATA[This example demonstrates the usage of Segger's emUSB-Device middleware to set up the USB block of PSOC&#8482; Edge MCU as a Mass Storage Class (MSC) device and run the (FatFs) file system through an external memory (microSD). This example is based on FreeRTOS.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-usb-device-msc-filesystem-freertos/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
         <num>2.2.1 release</num>
@@ -26989,16 +27256,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, alert, server, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, alert, server, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE Alert Server</name>
     <id>mtb-example-psoc-edge-btstack-alert-server</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-alert-server</uri>
     <description><![CDATA[The code example demonstrates Bluetooth&#174; LE Alert Notification Profile(ANP) from server side using PSOC&#8482; Edge E84 Evaluation kit. In this example, the PSOC&#8482; kit acts as an Alert Server, sending alert notifications to a remote device, such as a smartwatch or wearable device. These notifications can include events like incoming calls, emails, or text messages, enabling users to receive timely updates and stay connected.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-alert-server/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.1.0 release</num>
+        <commit>release-v2.1.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.0.0 release</num>
@@ -27006,16 +27277,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, alert, client, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, alert, client, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE Alert Client</name>
     <id>mtb-example-psoc-edge-btstack-alert-client</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-alert-client</uri>
     <description><![CDATA[The code example demonstrates Bluetooth&#174; LE Alert Notification Profile (ANP) from client side using PSOC&#8482; Edge E84 Evaluation kit. In this example, the PSOC&#8482; kit acts as an Alert Client, receiving alert notifications from a remote device, such as a smartphone. These notifications can include events like incoming calls, emails, or text messages, enabling users to stay connected and informed.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-alert-client/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.1.0 release</num>
+        <commit>release-v2.1.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.0.0 release</num>
@@ -27023,16 +27298,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, ble, sensorhub, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, ble, sensorhub, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE Sensorhub</name>
     <id>mtb-example-psoc-edge-btstack-sensor-hub</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-sensor-hub</uri>
     <description><![CDATA[This code example features a Bluetooth&#174; LE custom GATT Server (PSOC&#8482; Edge E84 MCU with AIROC&#8482; CYW55513) and the GATT client (smartphone). The PSOC&#8482; Edge E84 MCU is interfaced with a BMI270 Inertial Measurement Unit (IMU) sensor over an I2C interface using the BMI270 motion sensor library. The motion and temperature sensor readings are sent to the GATT Client over GATT notification in particular intervals. This interval can be changed by pressing the USER BTN 1  on the kit and the notify interval is stored in the NVM.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-sensor-hub/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.1.0 release</num>
@@ -27044,16 +27323,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="bluetooth, ble, ess, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="bluetooth, ble, ess, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE Environmental Sensing Service</name>
     <id>mtb-example-psoc-edge-btstack-ess</id>
     <category>Bluetooth&#174;</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-ess</uri>
     <description><![CDATA[This code example features a Bluetooth&#174; LE custom GATT Server (PSOC#8482; Edge E84 MCU with AIROC#8482; CYW55513) and the GATT client (smartphone). The PSOC#8482; Edge E84 MCU is interfaced with a BMI270 Inertial Measurement Unit (IMU) sensor over an I2C interface using the BMI270 sensor library. The temperature sensor readings are sent to the GATT Client over Bluetooth&#174; LE Environmental Sensing Service in particular intervals.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-ess/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>1.1.0 release</num>
+        <commit>release-v1.1.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>1.0.0 release</num>
@@ -27061,16 +27344,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="emulated, eeprom, nvm, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="emulated, eeprom, nvm, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Emulated EEPROM</name>
     <id>mtb-example-psoc-edge-emulated-eeprom</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-emulated-eeprom</uri>
     <description><![CDATA[This code example demonstrates Electrically Erasable Programmable Read-Only Memory (EEPROM) emulation in user Non-Volatile Memory (NVM) of PSOC&#8482; Edge MCU using `emeeprom` middleware.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-emulated-eeprom/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.2.0 release</num>
@@ -27111,16 +27398,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="core, benchmarking, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="core, benchmarking, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Core Benchmarking</name>
     <id>mtb-example-psoc-edge-coremark-port</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-coremark-port</uri>
     <description><![CDATA[This code example demonstrates how to run core benchmarking on the PSOC&#8482; Edge MCU. The PSOC&#8482; Edge MCU core benchmarking is based upon the EEMBC CoreMark&#174; benchmarking software. CoreMark&#174; is a registered trademark of EEMBC. The CoreMark&#174; benchmarking software has been modified by porting the software to run on the PSOC&#8482; Edge MCU. For information about this benchmarking, see this website. Note that the scores generated in this code example were not reviewed by the EEMBC, therefore is not an official CoreMark&#174; score.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-coremark-port/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse846_eval_epc2]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2]">
         <num>1.2.0 release</num>
@@ -27265,16 +27556,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="graphics, gfx, VGLite, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="graphics, gfx, VGLite, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Graphics using VGLite API</name>
     <id>mtb-example-psoc-edge-gfx-vglite</id>
     <category>Graphics</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-gfx-vglite</uri>
     <description><![CDATA[This code example demonstrates the utilization of Vivante's platform-independent VGLite Graphics APIs to carry out hardware-accelerated 2D vector drawing operations and render the generated image on a Waveshare 7-inch Raspberry Pi DSI LCD C display or a 10.1 inch 1024*600 TFT LCD (WF101JTYAHMNB0). The two LCDs are swappable and connected to the PSOC&#8482; Edge E84 Evaluation Kit via MIPI Display Serial Interface (DSI). The code is designed to run in a FreeRTOS environment.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-gfx-vglite/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.1.0 release</num>
@@ -27340,18 +27635,22 @@
       </version>
     </versions>
   </app>
-  <app keywords="graphics, gfx, lvgl, smartwatch, demo, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="graphics, gfx, lvgl, smartwatch, demo, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Graphics LVGL Smartwatch Demo</name>
     <id>mtb-example-psoc-edge-gfx-lvgl-smartwatch</id>
     <category>Graphics</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-gfx-lvgl-smartwatch</uri>
     <description><![CDATA[This code example highlights Infineon's comprehensive support for high-performance and low-power graphics applications on PSOC&#8482; Edge MCU. It showcases a GUI (Graphical User Interface) implementation of a smartwatch, primarily using a 1.43-inch MIPI DSI round AMOLED display in 466*466 resolution. This code example also implements the emulation of the round smartwatch GUI in same resolution on a 4.3-inch MIPI DSI Raspberry-Pi 800*480 TFT display. If you do not have access to the 1.43-inch display, you can run this code example on the 4.3-inch one which is widely available to purchase from the Raspberry-Pi ecosystem. All the three displays are swappable and connected to the PSOC&#8482; Edge E84 Evaluation Kit via MIPI DSI. This application demonstrates the ability to leverage the GPU (Graphics Processing Unit) for high-performance GUI rendering, as well as a CPU-rendered low-power always-on screen.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-gfx-lvgl-smartwatch/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>2.2.1 release</num>
         <commit>release-v2.2.1</commit>
       </version>
@@ -27401,6 +27700,10 @@
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>1.5.0 release</num>
+        <commit>release-v1.5.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>1.4.0 release</num>
@@ -27548,16 +27851,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="wifi, scan, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="wifi, scan, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Wi-Fi Scan</name>
     <id>mtb-example-psoc-edge-wifi-scan</id>
     <category>Wi-Fi</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-wifi-scan</uri>
     <description><![CDATA[This code example demonstrates how to configure different scan filters provided in the Wi-Fi connection manager (WCM) middleware and scan for the available Wi-Fi networks using PSOC&#8482; Edge MCU with AIROC&#8482; CYW55513 Wi-Fi & Bluetooth&#174; combo chip.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-wifi-scan/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.3.0 release</num>
@@ -27577,16 +27884,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="wifi, udp, client, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="wifi, udp, client, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Wi-Fi UDP Client</name>
     <id>mtb-example-psoc-edge-wifi-udp-client</id>
     <category>Wi-Fi</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-wifi-udp-client</uri>
     <description><![CDATA[This code example demonstrates the implementation of a UDP client running on PSOC&#8482; Edge MCU paired with AIROC&#8482; CYW55513 Wi-Fi & Bluetooth&#174; combo chips. The application establishes a connection with a remote UDP server, and based on the command received from the UDP server, turns the user LED1 ON or OFF. This example uses the Wi-Fi Core FreeRTOS lwIP mbedtls library. This library enables application development based on Wi-Fi, by pulling wifi-connection-manager, FreeRTOS, lwIP, mbed TLS, secure sockets and other dependent modules. The secure sockets library provides an easy-to-use API by abstracting the network stack (lwIP) and the security stack (mbed TLS).<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-wifi-udp-client/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.1.0 release</num>
@@ -27627,16 +27938,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="wifi, ble, iot, gateway, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="wifi, ble, iot, gateway, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Bluetooth LE W-Fi IoT gateway</name>
     <id>mtb-example-psoc-edge-btstack-wifi-iot-gateway</id>
     <category>Wi-Fi</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-btstack-wifi-iot-gateway</uri>
     <description><![CDATA[This code example demonstrates implementing a Bluetooth&#174; Wi-Fi IoT gateway using the MQTT client library and Bluetooth&#174; host stack on PSOC&#8482; Edge MCU coupled with AIROC&#8482; CYW55513 Wi-Fi & Bluetooth&#174; combo chip in the ModusToolbox&#8482; software environment. It uses the AWS IoT Device SDK library (MQTT and Thing Shadows) to publish and subscribe with the AWS cloud. The PSOC&#8482; Edge E84 kit receives cloud commands, controls USER LED 1 on a Bluetooth&#174; LE node via a GATT connection, and sends the LED state back to the cloud based on a user button press. <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-btstack-wifi-iot-gateway/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>1.1.0 release</num>
@@ -27648,16 +27963,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="wifi, virtual-mqtt, dualcore, vcm" req_capabilities_v2="pse8xxgp">
+  <app keywords="wifi, virtual-mqtt, dualcore, vcm" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Wi-Fi dual-core virtual MQTT client</name>
     <id>mtb-example-psoc-edge-wifi-dual-core-virtual-mqtt-client</id>
     <category>Wi-Fi</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-wifi-dual-core-virtual-mqtt-client</uri>
     <description><![CDATA[This example demonstrates how to connect to an MQTT client using both the local and virtual connectivity APIs on separate cores. The code also shows how developers can enjoy a consistent user experience when using both Application Programming Interface (APIs), as MW libraries handle communication between the cores, eliminating the need for applications to implement Inter-Processor Communication (IPC) for connectivity on the other core. <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-wifi-dual-core-virtual-mqtt-client/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>1.1.0 release</num>
@@ -27669,16 +27988,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="wifi, mqtt, client, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="wifi, mqtt, client, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Wi-Fi MQTT Client</name>
     <id>mtb-example-psoc-edge-wifi-mqtt-client</id>
     <category>Wi-Fi</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-wifi-mqtt-client</uri>
     <description><![CDATA[This code example demonstrates implementing an MQTT client using the MQTT library on PSOC&#8482; Edge MCU. The library uses the AWS IoT device SDK Port library and implements the glue layer that is required for the library to work with Infineon connectivity platforms.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-wifi-mqtt-client/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.3.0 release</num>
@@ -27698,16 +28021,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="i2s, audio, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="i2s, audio, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge I2S Audio</name>
     <id>mtb-example-psoc-edge-i2s</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-i2s</uri>
     <description><![CDATA[This example demonstrates how to use the Inter-IC Sound (I2S) hardware block PSOC&#8482; Edge MCU to interface with an audio codec. The I2S hardware block is configured to Arm&#174; Cortex&#174; M33 CPU.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-i2s/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
         <num>2.1.0 release</num>
@@ -27719,16 +28046,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="pdm, i2s, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="pdm, i2s, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge PDM to I2S</name>
     <id>mtb-example-psoc-edge-pdm-to-i2s</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-pdm-to-i2s</uri>
     <description><![CDATA[This code example demonstrates how to route pulse-density modulation (PDM) audio data to the inter-IC sound (I2S) interface in PSOC&#8482; Edge MCU. The PDM-PCM and I2S hardware block is configured to Arm&#174; Cortex&#174; M33 CPU.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-pdm-to-i2s/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_hmi]">
         <num>2.1.0 release</num>
@@ -27823,7 +28154,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="Sensory,DEEPCRAFT,mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="Sensory,DEEPCRAFT,mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Sensory Deploy</name>
     <id>mtb-example-psoc-edge-local-voice-sensory-deploy</id>
     <category>Audio</category>
@@ -27832,9 +28163,13 @@
     <p><b>NOTE: This code example requires the DEEPCRAFT&#8482; Audio Enhancement Tech Pack to be installed before importing the code. Install the tech pack from <a href="https://softwaretools.infineon.com/tools/com.ifx.tb.tool.modustoolboxsetup">ModusToolbox&#8482; Setup</a> to successfully build the code and to use AFE configurator. If the tech pack is installed after importing the code, Open the "mains_powered_ae_config.mtbafe" in proj_cm55 project via AFE configurator and save it.</b></p>
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-local-voice-sensory-deploy/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.1.0 release</num>
+        <commit>release-v2.1.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.0.0 release</num>
@@ -27988,16 +28323,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="graphics, gfx, single, double, buffering, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="graphics, gfx, single, double, buffering, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Graphics using single and double buffering</name>
     <id>mtb-example-psoc-edge-gfx-single-double-buffering</id>
     <category>Graphics</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-gfx-single-double-buffering</uri>
     <description><![CDATA[The code example showcases how to use the graphics subsystem of PSOC&#8482; Edge MCU to render images on an LCD screen, utilizing either single or double buffering mode. Single Buffering: A single buffer is used for draw and display the image frames sequentially.Double Buffering: This process involves using one buffer to create a frame while another buffer is simultaneously utilized to display the previously composed frame. In continuous mode (video burst), the buffers are swapped and used in a ping-pong fashion in the next iteration.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-gfx-single-double-buffering/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.3.1 release</num>
@@ -28063,16 +28402,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="graphics, gfx, dsi, ulpm, data, lane, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="graphics, gfx, dsi, ulpm, data, lane, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Graphics DSI ULPM on Data Lane</name>
     <id>mtb-example-psoc-edge-gfx-dsi-ulpm-data-lane</id>
     <category>Graphics</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-gfx-dsi-ulpm-data-lane</uri>
     <description><![CDATA[This code example demonstrates entry and exit in MIPI Display Serial Interface Ultra Low Power Mode (DSI ULPM) on data lane only. In this mode, the DSI PHY state machine is entering a low power state on data lane and allows to save some power when the LCD does not need to display. When the display is needed again, the DSI ULPM on data lane is exited and display should operate as before. This code example uses 4.3 inch 800*480 Waveshare LCD connected via MIPI DSI interface.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-gfx-dsi-ulpm-data-lane/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>2.1.1 release</num>
@@ -28424,7 +28767,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="xmc4300, xmc4000, ethercat, mtb-flow, ssc, industrial-communication" req_capabilities_v2="switch,kit_xmc43_relax_ecat_v1">
+  <app keywords="xmc4300, xmc4000, ethercat, mtb-flow, ssc, industrial-communication" req_capabilities_v2="[switch,kit_xmc43_relax_ecat_v1]">
     <name>XMC4300 EtherCAT SSC</name>
     <id>mtb-example-xmc43-ethcat-ssc</id>
     <category>Industrial Communication</category>
@@ -28451,7 +28794,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="xmc4800, xmc4000, ethercat, mtb-flow, ssc, industrial-communication" req_capabilities_v2="switch,kit_xmc48_relax_ecat_v1">
+  <app keywords="xmc4800, xmc4000, ethercat, mtb-flow, ssc, industrial-communication" req_capabilities_v2="[switch,kit_xmc48_relax_ecat_v1]">
     <name>XMC4800 EtherCAT SSC</name>
     <id>mtb-example-xmc48-ethcat-ssc</id>
     <category>Industrial Communication</category>
@@ -28515,7 +28858,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="motor,demo,mtb-flow" req_capabilities_v2="[kit_psc3m5_cc2]">
+  <app keywords="motor,demo,mtb-flow" req_capabilities_v2="[kit_psc3m5_cc2,kit_psc3m6_cc2]">
     <name>DUAL MOTOR DEMO</name>
     <id>mtb-example-ce241420-dual-motor-control</id>
     <category>Motor Control</category>
@@ -28527,6 +28870,10 @@
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
+        <num>1.4.0 release</num>
+        <commit>release-v1.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5,bsp_gen4]">
         <num>1.3.0 release</num>
@@ -28685,11 +29032,11 @@
         <num>2.4.2 release</num>
         <commit>release-v2.4.2</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.4.1 release</num>
         <commit>release-v2.4.1</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse84_hmi]">
         <num>2.4.0 release</num>
         <commit>release-v2.4.0</commit>
       </version>
@@ -28906,6 +29253,10 @@
         <commit>latest-v1.X</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_ai, kit_pse84_hmi]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_ai, kit_pse84_hmi]">
         <num>1.2.0 release</num>
         <commit>release-v1.2.0</commit>
       </version>
@@ -28919,16 +29270,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="deepcraft, ml, profiler, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="deepcraft, ml, profiler, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Machine Learning DEEPCRAFT Profiler</name>
     <id>mtb-example-psoc-edge-ml-deepcraft-profiler</id>
     <category>Machine Learning</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-ml-deepcraft-profiler</uri>
     <description><![CDATA[This code example demonstrates how to use the DEEPCRAFT&#8482; development flow on PSOC&#8482; Edge MCU, where you can have a pre-trained neural network (NN) model, which can be profiled and validated by the target device.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-ml-deepcraft-profiler/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai, kit_pse846_eval_epc2]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse84_ai]">
         <num>2.1.0 release</num>
@@ -29082,16 +29437,20 @@
       </version>
     </versions>
   </app>
-  <app keywords="security, power, srf, trustzone, mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="security, power, srf, trustzone, mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Secure Power Management with SRF</name>
     <id>mtb-example-psoc-edge-secure-power-management</id>
     <category>Security</category>
     <uri>https://github.com/Infineon/mtb-example-psoc-edge-secure-power-management</uri>
     <description><![CDATA[This code example demonstrates secure power management of Infineon's PSOC&#8482; Edge devices using Infineon's secure request framework (SRF), where non-secure CM33 application requests secure CM33 applications to perform the necessary configurations to achieve the desired power mode.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-secure-power-management/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4, kit_pse846_eval_epc2]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_eval_epc4]">
         <num>1.2.0 release</num>
@@ -29118,6 +29477,10 @@
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
+        <num>2.6.0 release</num>
+        <commit>release-v2.6.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2, kit_pse84_ai, kit_pse84_hmi, kit_pse846_eval_epc2]">
         <num>2.5.0 release</num>
@@ -29161,7 +29524,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="ml,ai hub,deploy vision,mtb-flow" req_capabilities_v2="pse8xxgp">
+  <app keywords="ml,ai hub,deploy vision,mtb-flow" req_capabilities_v2="[pse8xxgp,pse8x6]">
     <name>PSOC Edge Machine Learning AI Hub Deploy Vision</name>
     <id>mtb-example-psoc-edge-ml-aihub-deploy-vision</id>
     <category>Machine Learning</category>
@@ -29169,9 +29532,13 @@
     <description><![CDATA[This code example demonstrates a real-time human segmentation detection that uses a USB camera to capture live video and person segmentation model from DEEPCRAFT&#8482; - Model Zoo for PSOC&#8482; to detect human segmentation in the video feed using ModusToolbox&#8482;. The detected human segmentations are highlighted by drawing a bounding box around the human segmentation and displaying the corresponding text in a text box on the display.<br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-psoc-edge-ml-aihub-deploy-vision/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>pse8xxgp</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2, kit_pse846_eval_epc2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2, kit_pse846_eval_epc2]">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_pse84_eval_epc2]">
         <num>1.1.2 release</num>
@@ -29514,11 +29881,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce241885-oem-provisioning-app/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>cat1b</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
@@ -29533,11 +29900,11 @@
     <br><br>For more details, see the  <a href="https://github.com/Infineon/mtb-example-ce242969-spi-based-external-nor-flash/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>cat1b</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
@@ -29605,11 +29972,11 @@
     <description><![CDATA[This code example demonstrates the Power Suite PFC middleware on KIT_PSC3_PFC1 evaluation board. This low voltage PFC expansion board implements a flexible platform for evaluation of digitally controlled PFC using 2-phases Totem Pole power stage.]]></description>
     <req_capabilities>cat1b</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
@@ -30348,6 +30715,14 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243085-otw-dfu/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4,bsp_gen6]">
+        <num>Latest 2.X release</num>
+        <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4,bsp_gen6]">
+        <num>2.0.0 release</num>
+        <commit>release-v2.0.0</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4,bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
@@ -30368,6 +30743,32 @@
     <uri>https://github.com/Infineon/mtb-example-ce243298-live-firmware-update</uri>
     <description><![CDATA[This code example demonstrates how to perform a secure single core firmware update without a device reset by leveraging the dual bank feature of the PSOC&trade; Control C3M6 MCU flash.
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243298-live-firmware-update/blob/master/README.md">README on GitHub</a>.]]></description>
+    <versions>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4,bsp_gen6]">
+        <num>Latest 2.X release</num>
+        <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4,bsp_gen6]">
+        <num>2.0.0 release</num>
+        <commit>release-v2.0.0</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4,bsp_gen6]">
+        <num>Latest 1.X release</num>
+        <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4,bsp_gen6]">
+        <num>1.0.0 release</num>
+        <commit>release-v1.0.0</commit>
+      </version>
+    </versions>
+  </app>
+  <app keywords="security, secure-boot, tf-m, trusted-firmware-m, mtb-flow" req_capabilities_v2="[kit_psc3m6_eval]">
+    <name>Basic TF-M Application</name>
+    <id>mtb-example-ce243909-tfm-application</id>
+    <category>Security</category>
+    <uri>https://github.com/Infineon/mtb-example-ce243909-tfm-application</uri>
+    <description><![CDATA[This is a basic code example for getting started with TrustedFirmware-M (TF-M) on Infineon's PSOC&trade; Control C3M6 MCU. The example demonstrates how to initialize the TF-M NS interface in CM33 NS project and use the services offered by TF-M with PSA APIs. The code example is designed to work with Edge Protect bootloader.
+    <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243909-tfm-application/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4,bsp_gen6]">
         <num>Latest 1.X release</num>
@@ -30536,6 +30937,10 @@
         <commit>latest-v1.X</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
+        <num>1.0.1 release</num>
+        <commit>release-v1.0.1</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
@@ -30552,6 +30957,10 @@
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
+        <num>1.0.1 release</num>
+        <commit>release-v1.0.1</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.0.0 release</num>
@@ -30572,6 +30981,10 @@
         <commit>latest-v1.X</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
+        <num>1.0.1 release</num>
+        <commit>release-v1.0.1</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
@@ -30588,6 +31001,10 @@
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
+        <num>1.0.1 release</num>
+        <commit>release-v1.0.1</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.0.0 release</num>
@@ -30642,6 +31059,10 @@
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
+        <num>1.0.2 release</num>
+        <commit>release-v1.0.2</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6]">
         <num>1.0.1 release</num>
@@ -32400,7 +32821,7 @@
     <id>mtb-example-ce243494-three-phase-pwm-sync-adc</id>
     <category>Peripherals</category>
     <uri>https://github.com/Infineon/mtb-example-ce243494-three-phase-pwm-sync-adc</uri>
-    <description><![CDATA[This code example generates three complementary PWM signal pairs with dead time (U, V, and W phases of a three-phase inverter) and samples three SAR ADC channels simultaneously at a fixed instant inside every PWM period. 
+    <description><![CDATA[This code example generates three complementary PWM signal pairs with dead time (U, V, and W phases of a three-phase inverter) and samples three SAR ADC channels simultaneously at a fixed instant inside every PWM period.
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243494-three-phase-pwm-sync-adc/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_lite]">
