@@ -30762,24 +30762,6 @@
       </version>
     </versions>
   </app>
-  <app keywords="security, secure-boot, tf-m, trusted-firmware-m, mtb-flow" req_capabilities_v2="[kit_psc3m6_eval]">
-    <name>Basic TF-M Application</name>
-    <id>mtb-example-ce243909-tfm-application</id>
-    <category>Security</category>
-    <uri>https://github.com/Infineon/mtb-example-ce243909-tfm-application</uri>
-    <description><![CDATA[This is a basic code example for getting started with TrustedFirmware-M (TF-M) on Infineon's PSOC&trade; Control C3M6 MCU. The example demonstrates how to initialize the TF-M NS interface in CM33 NS project and use the services offered by TF-M with PSA APIs. The code example is designed to work with Edge Protect bootloader.
-    <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243909-tfm-application/blob/master/README.md">README on GitHub</a>.]]></description>
-    <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4,bsp_gen6]">
-        <num>Latest 1.X release</num>
-        <commit>latest-v1.X</commit>
-      </version>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4,bsp_gen6]">
-        <num>1.0.0 release</num>
-        <commit>release-v1.0.0</commit>
-      </version>
-    </versions>
-  </app>
   <app keywords="adc, dma, mtb-flow" req_capabilities_v2="[kit_psc3m6_eval]">
     <name>ADC trigger DMA</name>
     <id>mtb-example-ce243302-adc-trigger-dma</id>
