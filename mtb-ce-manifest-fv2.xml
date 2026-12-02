@@ -20999,9 +20999,13 @@
     ]]></description>
     <req_capabilities>led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.5.0 release</num>
+        <commit>release-v2.5.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>2.4.0 release</num>
@@ -21102,7 +21106,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="mtb-flow,flash,code flash,hal" req_capabilities_v2="uart [t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
+  <app keywords="mtb-flow,flash,code flash,hal" req_capabilities_v2="uart [t2gbh,t2gbh_lite,t2gc2d,xmc5000,t2gbe]">
     <name>Code flash sector data updating</name>
     <id>mtb-example-ce240753-code-flash-sector-data-updating</id>
     <category>Peripherals</category>
@@ -21111,9 +21115,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240753-code-flash-sector-data-updating/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
         <num>2.3.0 release</num>
@@ -21137,7 +21145,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="cryptography,aes,mtb-flow" req_capabilities_v2="uart [t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
+  <app keywords="cryptography,aes,mtb-flow" req_capabilities_v2="uart [t2gbh,t2gbh_lite,t2gc2d,xmc5000,t2gbe]">
     <name>Cryptography AES demonstration</name>
     <id>mtb-example-ce240758-crypto-aes</id>
     <category>Peripherals</category>
@@ -21146,9 +21154,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240758-crypto-aes/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
         <num>2.3.0 release</num>
@@ -21172,7 +21184,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="cryptography,sha2,message digest,hash,mtb-flow" req_capabilities_v2="uart [t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="cryptography,sha2,message digest,hash,mtb-flow" req_capabilities_v2="uart [t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>Cryptography SHA demonstration</name>
     <id>mtb-example-ce240759-crypto-sha</id>
     <category>Peripherals</category>
@@ -21181,9 +21193,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240759-crypto-sha/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>2.3.0 release</num>
@@ -21207,7 +21223,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="cryptography,trng,mtb-flow" req_capabilities_v2="std_crypto uart [t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
+  <app keywords="cryptography,trng,mtb-flow" req_capabilities_v2="std_crypto uart [t2gbe,t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
     <name>Cryptography True Random Number Generation</name>
     <id>mtb-example-ce240747-crypto-trng</id>
     <category>Peripherals</category>
@@ -21216,9 +21232,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240747-crypto-trng/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart std_crypto</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
         <num>2.3.0 release</num>
@@ -21242,7 +21262,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="fault handling,mtb-flow" req_capabilities_v2="uart [t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="fault handling,mtb-flow" req_capabilities_v2="uart [t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>Fault handling</name>
     <id>mtb-example-ce240760-fault-handling</id>
     <category>Peripherals</category>
@@ -21251,9 +21271,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240760-fault-handling/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>2.3.0 release</num>
@@ -21277,7 +21301,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="fault handling,mtb-flow" req_capabilities_v2="uart [t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="fault handling,mtb-flow" req_capabilities_v2="uart [t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>FAULT REPORT Configuration</name>
     <id>mtb-example-ce242311-fault-report-configuration</id>
     <category>Peripherals</category>
@@ -21286,9 +21310,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce242311-fault-report-configuration/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>1.2.0 release</num>
@@ -21313,9 +21341,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240754-gpio-interrupt/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>led switch low_power</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
+        <num>2.5.0 release</num>
+        <commit>release-v2.5.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>2.4.0 release</num>
@@ -21343,7 +21375,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="i2c,master,slave,mtb-flow" req_capabilities_v2="i2c led [t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
+  <app keywords="i2c,master,slave,mtb-flow" req_capabilities_v2="i2c led [t2gbe,t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
     <name>I2C master</name>
     <id>mtb-example-ce240761-i2c-master</id>
     <category>Peripherals</category>
@@ -21352,9 +21384,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240761-i2c-master/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>led i2c</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
         <num>2.3.0 release</num>
@@ -21378,7 +21414,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="i2c,slave,mtb-flow" req_capabilities_v2="i2c led [t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
+  <app keywords="i2c,slave,mtb-flow" req_capabilities_v2="i2c led [t2gbe,t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
     <name>I2C slave</name>
     <id>mtb-example-ce240762-i2c-slave</id>
     <category>Peripherals</category>
@@ -21387,9 +21423,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240762-i2c-slave/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>led i2c</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
         <num>2.3.0 release</num>
@@ -21413,7 +21453,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="mtb-flow,led,pwm,square wave,frequency,duty cycle,blinky,blinking" req_capabilities_v2="led [t2gc2d,t2gbh,t2gbh_lite,xmc5000]">
+  <app keywords="mtb-flow,led,pwm,square wave,frequency,duty cycle,blinky,blinking" req_capabilities_v2="led [t2gc2d,t2gbh,t2gbh_lite,xmc5000,t2gbe]">
     <name>TCPWM square wave</name>
     <id>mtb-example-ce240763-pwm-square-wave</id>
     <category>Peripherals</category>
@@ -21422,9 +21462,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240763-pwm-square-wave/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5] [kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_xmc52_evk,kit_t2g_b_h_16m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5] [kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_xmc52_evk,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5] [kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_xmc52_evk,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5] [kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_xmc52_evk,kit_t2g_b_h_16m_lite]">
         <num>2.3.0 release</num>
@@ -21540,6 +21584,10 @@
         <commit>latest-v2.X</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.5.0 release</num>
+        <commit>release-v2.5.0</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>2.4.0 release</num>
         <commit>release-v2.4.0</commit>
       </version>
@@ -21565,7 +21613,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="lvd,interrupt,mtb-flow" req_capabilities_v2="led [t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
+  <app keywords="lvd,interrupt,mtb-flow" req_capabilities_v2="led [t2gbe,t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
     <name>LVD interrupt</name>
     <id>mtb-example-ce240765-lvd-interrupt</id>
     <category>Peripherals</category>
@@ -21574,9 +21622,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240765-lvd-interrupt/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,xmc5000]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,xmc5000,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,xmc5000,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.4.0 release</num>
+        <commit>release-v1.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,xmc5000]">
         <num>1.3.0 release</num>
@@ -21596,7 +21648,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="mcwdt,mtb-flow" req_capabilities_v2="uart [t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="mcwdt,mtb-flow" req_capabilities_v2="uart [t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>MCWDT interrupt</name>
     <id>mtb-example-ce240766-mcwdt</id>
     <category>Peripherals</category>
@@ -21605,9 +21657,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240766-mcwdt/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>2.3.0 release</num>
@@ -21681,7 +21737,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="uart,transmit,receive,dma,mtb-flow" req_capabilities_v2="led [t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="uart,transmit,receive,dma,mtb-flow" req_capabilities_v2="led [t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>SCB UART transmit-receive with DMA</name>
     <id>mtb-example-ce240768-uart-transmit-receive-dma</id>
     <category>Peripherals</category>
@@ -21690,9 +21746,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240768-uart-transmit-receive-dma/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.4.0 release</num>
+        <commit>release-v1.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>1.3.0 release</num>
@@ -21799,9 +21859,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240771-canfd/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>can</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.5.0 release</num>
+        <commit>release-v2.5.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>2.4.0 release</num>
@@ -21829,7 +21893,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="adc, evtgen, t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
+  <app keywords="adc, evtgen, t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
     <name>Event generator trigger ADC</name>
     <id>mtb-example-ce240772-evtgen-active-trigger-adc</id>
     <category>Peripherals</category>
@@ -21838,9 +21902,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240772-evtgen-active-trigger-adc/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>adc</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
         <num>2.3.0 release</num>
@@ -21864,7 +21932,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="gpio" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="gpio" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d,t2gbe]">
     <name>GPIO pins</name>
     <id>mtb-example-ce240773-gpio-pins</id>
     <category>Peripherals</category>
@@ -21872,9 +21940,13 @@
     <description><![CDATA[This code example demonstrates the GPIO pin operation on the TRAVEO T2G MCU, using the Eclipse IDE for ModusToolbox&#8482; software environment. It covers reading, writing, handling interrupts, and complete configuration.
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240773-gpio-pins/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.4.0 release</num>
+        <commit>release-v1.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>1.3.0 release</num>
@@ -21894,7 +21966,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="rtc, t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
+  <app keywords="rtc, t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d,xmc5000,t2gbe]">
     <name>Real-time clock basics</name>
     <id>mtb-example-ce240774-rtc-basics</id>
     <category>Peripherals</category>
@@ -21902,9 +21974,13 @@
     <description><![CDATA[This example demonstrates the use of the real-time clock (RTC) in the Infineon MCU. It shows how to get and set the time in the RTC using the RTC PDL API. The example also supports the daylight saving time (DST) feature. A UART interface is used to input the time and configure the RTC.
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240774-rtc-basics/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
         <num>2.3.0 release</num>
@@ -21990,7 +22066,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="tcpwm, pwm, t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
+  <app keywords="tcpwm, pwm, t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
     <name>TCPWM dead-time mode</name>
     <id>mtb-example-ce240777-tcpwm-dt</id>
     <category>Peripherals</category>
@@ -21998,9 +22074,13 @@
     <description><![CDATA[This code example shows TCPWM dead-time mode function. The PWM line and PWM COMPL pins output 1 kHz frequency wave with 250 us PWM left-align in the PWM dead-time mode.
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240777-tcpwm-dt/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.4.0 release</num>
+        <commit>release-v1.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
         <num>1.3.0 release</num>
@@ -24020,7 +24100,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gbh,t2gbh-lite" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gbh,t2gbh-lite" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>TCPWM Asymmetric PWM Generation</name>
     <id>mtb-example-ce242532-tcpwm-asymmetric-pwm-generation</id>
     <category>Peripherals</category>
@@ -24029,9 +24109,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce242532-tcpwm-asymmetric-pwm-generation/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities/>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>1.2.0 release</num>
@@ -24047,7 +24131,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gbh,t2gbh-lite" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gbh,t2gbh-lite" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d,t2gbe]">
     <name>ADC Pulse Detection</name>
     <id>mtb-example-ce242513-adc-pulse-detection</id>
     <category>Peripherals</category>
@@ -24056,9 +24140,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce242513-adc-pulse-detection/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities/>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>1.2.0 release</num>
@@ -24074,7 +24162,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gbh,t2gbh-lite" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gbh,t2gbh-lite" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>ADC Range Detection</name>
     <id>mtb-example-ce242514-adc-range-detection</id>
     <category>Peripherals</category>
@@ -24083,9 +24171,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce242514-adc-range-detection/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities/>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>1.2.0 release</num>
@@ -24101,7 +24193,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>SAR ADC various processing of conversion results</name>
     <id>mtb-example-ce240997-adc-processing-result</id>
     <category>Peripherals</category>
@@ -24110,9 +24202,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240997-adc-processing-result/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities/>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.3.0 release</num>
+        <commit>release-v2.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>2.2.0 release</num>
@@ -24132,7 +24228,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>Flash ECC error injection</name>
     <id>mtb-example-ce240950-flash-ecc-injection</id>
     <category>Peripherals</category>
@@ -24141,9 +24237,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240950-flash-ecc-injection/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>t2gc2d</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>2.3.0 release</num>
@@ -24171,7 +24271,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>Interrupt NMI timing protection</name>
     <id>mtb-example-ce240937-nmi-timing-protection</id>
     <category>Peripherals</category>
@@ -24180,9 +24280,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240937-nmi-timing-protection/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities/>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>2.1.0 release</num>
@@ -24198,7 +24302,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>Software interrupt</name>
     <id>mtb-example-ce240938-software-interrupt</id>
     <category>Peripherals</category>
@@ -24207,9 +24311,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240938-software-interrupt/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities/>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>2.3.0 release</num>
@@ -24233,7 +24341,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>M-DMA Memorycopy</name>
     <id>mtb-example-ce242541-mdma-memorycopy</id>
     <category>Peripherals</category>
@@ -24242,9 +24350,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce242541-mdma-memorycopy/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>t2gc2d</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>1.2.0 release</num>
@@ -24260,7 +24372,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>M-DMA Scatter Transfer</name>
     <id>mtb-example-ce240944-mdma-scatter</id>
     <category>Peripherals</category>
@@ -24269,9 +24381,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240944-mdma-scatter/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>t2gc2d</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>2.3.0 release</num>
@@ -24295,7 +24411,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>P-DMA ECC error injection</name>
     <id>mtb-example-ce240951-pdma-ecc-injection</id>
     <category>Peripherals</category>
@@ -24304,9 +24420,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240951-pdma-ecc-injection/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>t2gc2d</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.2.0 release</num>
+        <commit>release-v2.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>2.1.0 release</num>
@@ -24326,7 +24446,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>PROT PPU ECC injection</name>
     <id>mtb-example-ce240952-prot-ppu-ecc-injection</id>
     <category>Peripherals</category>
@@ -24335,9 +24455,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240952-prot-ppu-ecc-injection/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities/>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.4.0 release</num>
+        <commit>release-v2.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>2.3.0 release</num>
@@ -24361,7 +24485,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>TCPWM simultaneous startup by software trigger</name>
     <id>mtb-example-ce240925-tcpwm-simultaneous-startup</id>
     <category>Peripherals</category>
@@ -24370,9 +24494,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240925-tcpwm-simultaneous-startup/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>t2gc2d</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>2.5.0 release</num>
+        <commit>release-v2.5.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite]">
         <num>2.4.0 release</num>
@@ -24400,7 +24528,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>TCPWM counter using Smart IO</name>
     <id>mtb-example-ce240927-tcpwm-counter-smartio</id>
     <category>Peripherals</category>
@@ -24409,9 +24537,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce240927-tcpwm-counter-smartio/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>t2gc2d</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.4.0 release</num>
+        <commit>release-v1.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen4,bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite]">
         <num>1.3.0 release</num>
@@ -25005,9 +25137,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241259-mdma-2d-transfer/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>mdma</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.5.0 release</num>
+        <commit>release-v1.5.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>1.4.0 release</num>
@@ -25040,9 +25176,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce242310-pdma-2d-transfer/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities/>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.4.0 release</num>
+        <commit>release-v1.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>1.3.0 release</num>
@@ -28601,7 +28741,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="freertos, t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
+  <app keywords="freertos, t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d,xmc5000,t2gbe]">
     <name>FreeRTOS blinky</name>
     <id>mtb-example-ce241258-freertos-blinky</id>
     <category>Getting Started</category>
@@ -28610,9 +28750,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241258-freertos-blinky/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.4.0 release</num>
+        <commit>release-v1.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
         <num>1.3.0 release</num>
@@ -28632,7 +28776,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="eeprom, t2gc2d" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
+  <app keywords="eeprom, t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d,xmc5000]">
     <name>Emulated EEPROM</name>
     <id>mtb-example-ce241184-emulated-eeprom</id>
     <category>Peripherals</category>
@@ -28641,9 +28785,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241184-emulated-eeprom/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>uart led</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_xmc52_evk]">
         <num>1.2.0 release</num>
@@ -28736,7 +28884,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d,tcpwm]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>TCPWM QuadDec direction detection</name>
     <id>mtb-example-ce241430-tcpwm-quaddec-direction-detection</id>
     <category>Peripherals</category>
@@ -28745,9 +28893,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce241430-tcpwm-quaddec-direction-detection/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>tcpwm</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5] [kit_t2g_b_e_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go]">
+        <num>1.4.0 release</num>
+        <commit>release-v1.4.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6,bsp_gen5] [kit_t2g_b_e_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite]">
         <num>1.3.0 release</num>
@@ -29867,6 +30019,10 @@
         <commit>latest-v1.X</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go]">
+        <num>1.1.0 release</num>
+        <commit>release-v1.1.0</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
@@ -30533,9 +30689,13 @@
     <description><![CDATA[This code example demonstrates how to use the RX TOP FIFO callback mechanism in TRAVEO&trade; T2G devices to send a user defined CAN message to PCAN and when a CAN message is received, an interrupt-driven callback reads the frame from the RX TOP FIFO, increments the received message ID by 1, and transmits the frame back to the PCAN interface. The original and transmitted messages can be monitored over PCAN-View.
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce242487-canfd-top-fifo-pcan/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_c_2d_6m_lite,kit_t2g_b_h_lite,kit_t2g_b_e_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_c_2d_6m_lite,kit_t2g_b_h_lite,kit_t2g_b_e_lite,kit_t2g_b_e_2go,kit_t2g_b_h_16m_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_c_2d_6m_lite,kit_t2g_b_h_lite,kit_t2g_b_e_lite,kit_t2g_b_e_2go,kit_t2g_b_h_16m_lite]">
+        <num>1.1.0 release</num>
+        <commit>release-v1.1.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_c_2d_6m_lite,kit_t2g_b_h_lite,kit_t2g_b_e_lite]">
         <num>1.0.0 release</num>
@@ -30562,7 +30722,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="mtb-flow" req_capabilities_v2="[t2gbh,t2gbh_lite,t2gc2d]">
+  <app keywords="mtb-flow" req_capabilities_v2="[t2gbe,t2gbh,t2gbh_lite,t2gc2d]">
     <name>TCPWM software kill</name>
     <id>mtb-example-ce242774-software-kill</id>
     <category>Peripherals</category>
@@ -30570,9 +30730,13 @@
     <description><![CDATA[This code example uses a software kill command to stop the PWM signal output by TCPWM. When the application is started, the SysTick timer starts and the LED turns on. When the SysTick timer counts 10 seconds, a software kill is issued and the LED turns off.
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce242774-software-kill/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_b_h_evk,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_b_h_evk,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_b_h_evk,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_b_h_evk,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite]">
         <num>1.1.0 release</num>
@@ -30601,7 +30765,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="mtb-flow" req_capabilities_v2="[t2gbe,t2gbh_lite,t2gc2d]">
+  <app keywords="mtb-flow" req_capabilities_v2="[t2gbe,t2gbh_lite,t2gc2d,t2gbh]">
     <name>TCPWM pseudo-random</name>
     <id>mtb-example-ce243079-tcpwm-pseudo-random-mode</id>
     <category>Peripherals</category>
@@ -30609,9 +30773,13 @@
     <description><![CDATA[This code example demonstrates the generation of random width PWM signals using Pulse width modulation pseudo-random mode (PWM PR) function in TCPWM. The PWM PR functionality changes the counter value using the linear feedback shift register (LFSR). This results in a pseudo random number sequence. A signal similar to a PWM signal is created by comparing the counter value COUNTER with the CC0/1 register. The generated signal has different frequency/noise characteristics than a regular PWM signal. This code example shows the following configuration example.
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243079-tcpwm-pseudo-random-mode/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_b_e_lite,kit_t2g_c_2d_6m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_b_h_evk,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_b_h_evk,kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.1.0 release</num>
+        <commit>release-v1.1.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_b_e_lite,kit_t2g_c_2d_6m_lite]">
         <num>1.0.0 release</num>
@@ -30637,7 +30805,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="mtb-flow" req_capabilities_v2="[t2gbh_lite,t2gc2d]">
+  <app keywords="mtb-flow" req_capabilities_v2="[t2gbh_lite,t2gc2d,t2gbe]">
     <name>CAN FD loopback mode</name>
     <id>mtb-example-ce242995-canfd-loopback-mode</id>
     <category>Peripherals</category>
@@ -30645,9 +30813,13 @@
     <description><![CDATA[This code example demonstrates the implementation of CAN FD internal loopback mode in TRAVEO&trade; T2G devices where a user defined CAN message is transmitted, received and verified, with the received message displayed on a terminal and indicated by a USER LED. The example demonstrates a self-contained loopback test allowing for verification of the CAN FD block's functionality.
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce242995-canfd-loopback-mode/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_16m_lite]">
         <num>1.1.0 release</num>
@@ -32835,7 +33007,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gc2d,t2gbh,t2gbh_lite]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gc2d,t2gbh,t2gbh_lite]">
     <name>TCPWM capture</name>
     <id>mtb-example-ce243272-tcpwm-capture</id>
     <category>Peripherals</category>
@@ -32844,9 +33016,13 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243272-tcpwm-capture/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>t2gc2d</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_b_h_16m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.1.0 release</num>
+        <commit>release-v1.1.0</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_b_h_16m_lite]">
         <num>1.0.0 release</num>
@@ -32868,6 +33044,63 @@
         <commit>latest-v1.X</commit>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_c_2d_4m_lite,kit_t2g_c_2d_6m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite,kit_t2g_b_h_16m_lite]">
+        <num>1.0.0 release</num>
+        <commit>release-v1.0.0</commit>
+      </version>
+    </versions>
+  </app>
+  <app keywords="t2gbe" req_capabilities_v2="[t2gbe]">
+    <name>Switching between power modes</name>
+    <id>mtb-example-ce243659-switching-between-power-modes</id>
+    <category>Getting Started</category>
+    <uri>https://github.com/Infineon/mtb-example-ce243659-switching-between-power-modes</uri>
+    <description><![CDATA[This code example demonstrates how to transition Infineon's TRAVEO&#8482; T2G MCU between the Active, Sleep, Deep Sleep, and Hibernate power states, and how to wake up and return to the Active state. This multi-core application has the main function running on the CM4 core.
+    <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243659-switching-between-power-modes/blob/master/README.md">README on GitHub</a>.]]></description>
+    <req_capabilities>t2gbe</req_capabilities>
+    <versions>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>Latest 1.X release</num>
+        <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.0.0 release</num>
+        <commit>release-v1.0.0</commit>
+      </version>
+    </versions>
+  </app>
+  <app keywords="t2gbe" req_capabilities_v2="[t2gbe]">
+    <name>Low power wakeup from RTC alarm</name>
+    <id>mtb-example-ce243685-low-power-wakeup-from-rtc-alarm</id>
+    <category>Peripherals</category>
+    <uri>https://github.com/Infineon/mtb-example-ce243685-low-power-wakeup-from-rtc-alarm</uri>
+    <description><![CDATA[This code example demonstrates how to enter Deep Sleep and Hibernate modes and how to wake up using the RTC alarm.
+    <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243685-low-power-wakeup-from-rtc-alarm/blob/master/README.md">README on GitHub</a>.]]></description>
+    <req_capabilities>t2gbe</req_capabilities>
+    <versions>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>Latest 1.X release</num>
+        <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>1.0.0 release</num>
+        <commit>release-v1.0.0</commit>
+      </version>
+    </versions>
+  </app>
+  <app keywords="t2gbe" req_capabilities_v2="[t2gbe]">
+    <name>Multi-core IPC pipes</name>
+    <id>mtb-example-ce243686-multicore-ipc-pipes</id>
+    <category>Peripherals</category>
+    <uri>https://github.com/Infineon/mtb-example-ce243686-multicore-ipc-pipes</uri>
+    <description><![CDATA[This code example demonstrates the usage of the inter-processor communication (IPC) driver to implement a message pipe in the MCU.
+    <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243686-multicore-ipc-pipes/blob/master/README.md">README on GitHub</a>.]]></description>
+    <req_capabilities>t2gbe</req_capabilities>
+    <versions>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
+        <num>Latest 1.X release</num>
+        <commit>latest-v1.X</commit>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_e_2go,kit_t2g_b_e_lite]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
