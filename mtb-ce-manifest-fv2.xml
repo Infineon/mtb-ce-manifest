@@ -4801,24 +4801,6 @@
       </version>
     </versions>
   </app>
-  <app keywords="fx20,fx3g2,lms,bootloader,signature,u3v" req_capabilities_v2="fx3g2">
-    <name>Secure Boot with Leighton-Micali Signature</name>
-    <id>mtb-example-fx20-lms-secureboot</id>
-    <category>Peripherals</category>
-    <uri>https://github.com/Infineon/mtb-example-fx20-lms-secureboot</uri>
-    <description><![CDATA[This workspace demonstrates implementation of a secure-boot supported bootloader and USB3Vision application example for the EZ-USB&#8482; FX20 device.
-    <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-fx20-lms-secureboot/blob/master/README.md">README on GitHub</a>.]]></description>
-    <versions>
-      <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
-        <num>latest 1.X</num>
-        <commit>latest-v1.X</commit>
-      </version>
-      <version flow_version="2.0" tools_min_version="3.4.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen4]">
-        <num>1.0.0 release</num>
-        <commit>release-v1.0.0</commit>
-      </version>
-    </versions>
-  </app>
   <app keywords="fx2g3,uart,led" req_capabilities_v2="fx2g3">
     <name>Hello World</name>
     <id>mtb-example-fx2g3-hello-world</id>
