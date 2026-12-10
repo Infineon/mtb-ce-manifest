@@ -379,7 +379,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="mtb-flow,led,pwm,square wave,frequency,duty cycle,blinky,blinking" req_capabilities_v2="hal led [psoc6,t2gbe,kit_xmc72_evk,kit_xmc71_evk_lite_v1,kit_xmc71_evk_lite_v2,kit_xmc72_mur_43439m2,cyw20829,cyw920829m2evk_02,cyw89829,cyw989829m2evb_01]">
+  <app keywords="mtb-flow,led,pwm,square wave,frequency,duty cycle,blinky,blinking" req_capabilities_v2="hal led [psoc6,kit_xmc72_evk,kit_xmc71_evk_lite_v1,kit_xmc71_evk_lite_v2,kit_xmc72_mur_43439m2,cyw20829,cyw920829m2evk_02,cyw89829,cyw989829m2evb_01]">
     <name>HAL PWM Square Wave</name>
     <id>mtb-example-hal-pwm-square-wave</id>
     <category>Peripherals</category>
@@ -642,7 +642,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="i2c,master,slave,mtb-flow" req_capabilities_v2="hal led i2c [psoc6,t2gbe,kit_xmc72_evk,kit_xmc71_evk_lite_v1,kit_xmc71_evk_lite_v2,kit_xmc72_mur_43439m2,cyw20829,cyw920829m2evk_02,cyw89829,cyw989829m2evb_01]">
+  <app keywords="i2c,master,slave,mtb-flow" req_capabilities_v2="hal led i2c [psoc6,kit_xmc72_evk,kit_xmc71_evk_lite_v1,kit_xmc71_evk_lite_v2,kit_xmc72_mur_43439m2,cyw20829,cyw920829m2evk_02,cyw89829,cyw989829m2evb_01]">
     <name>HAL I2C Master</name>
     <id>mtb-example-hal-i2c-master</id>
     <category>Peripherals</category>
@@ -2145,7 +2145,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="cryptography,sha2,message digest,hash,mtb-flow" req_capabilities_v2="uart std_crypto [psoc6,t2gbe]">
+  <app keywords="cryptography,sha2,message digest,hash,mtb-flow" req_capabilities_v2="uart std_crypto [psoc6]">
     <name>Cryptography SHA Demonstration</name>
     <id>mtb-example-psoc6-crypto-sha</id>
     <category>Peripherals</category>
@@ -9973,7 +9973,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="cryptography,trng,mtb-flow" req_capabilities_v2="hal uart std_crypto [psoc6,t2gbe,kit_xmc72_evk,kit_xmc71_evk_lite_v1,kit_xmc71_evk_lite_v2,kit_xmc72_mur_43439m2]">
+  <app keywords="cryptography,trng,mtb-flow" req_capabilities_v2="hal uart std_crypto [psoc6,kit_xmc72_evk,kit_xmc71_evk_lite_v1,kit_xmc71_evk_lite_v2,kit_xmc72_mur_43439m2]">
     <name>Cryptography TRNG Demonstration</name>
     <id>mtb-example-hal-crypto-trng</id>
     <category>Peripherals</category>
@@ -10063,7 +10063,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="cryptography,aes,mtb-flow" req_capabilities_v2="uart std_crypto [psoc6,t2gbe]">
+  <app keywords="cryptography,aes,mtb-flow" req_capabilities_v2="uart std_crypto [psoc6]">
     <name>Cryptography AES Demonstration</name>
     <id>mtb-example-psoc6-crypto-aes</id>
     <category>Peripherals</category>
@@ -15418,7 +15418,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="i2c,slave,mtb-flow" req_capabilities_v2="hal led i2c [psoc6,t2gbe,kit_xmc72_evk,kit_xmc71_evk_lite_v1,kit_xmc71_evk_lite_v2,kit_xmc72_mur_43439m2,cyw20829,cyw920829m2evk_02,cyw89829,cyw989829m2evb_01]">
+  <app keywords="i2c,slave,mtb-flow" req_capabilities_v2="hal led i2c [psoc6,kit_xmc72_evk,kit_xmc71_evk_lite_v1,kit_xmc71_evk_lite_v2,kit_xmc72_mur_43439m2,cyw20829,cyw920829m2evk_02,cyw89829,cyw989829m2evb_01]">
     <name>HAL I2C Slave</name>
     <id>mtb-example-hal-i2c-slave</id>
     <category>Peripherals</category>
@@ -25109,7 +25109,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh_lite,t2gc2d]">
     <name>M-DMA 1D Transfer</name>
     <id>mtb-example-ce243043-mdma-1d-transfer</id>
     <category>Peripherals</category>
@@ -25118,11 +25118,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243043-MDMA-1D-transfer/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>t2gc2d</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_lite]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
@@ -25202,7 +25202,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="mtb-flow,adc,uart" req_capabilities_v2="t2gbh t2gbh_lite [t2gbh,t2gbh_lite]">
+  <app keywords="mtb-flow,adc,uart" req_capabilities_v2="[t2gbh,t2gbh_lite]">
     <name>SAR ADC Three channels simultaneous conversion triggered by TCPWM</name>
     <id>mtb-example-ce242512-adc-simul-conversion</id>
     <category>Peripherals</category>
@@ -25210,11 +25210,11 @@
     <description><![CDATA[This code example demonstrates how to convert multiple SAR ADC (Successive Approximation Register Analog-to-Digital Converter) channels simultaneously by triggering the TCPWM (Timer, Counter and PWM) counter.
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce242512-adc-simul-conversion/blob/master/README.md">README on GitHub</a>.]]></description>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen6] [kit_t2g_b_h_16m_lite,kit_t2g_b_h_evk,kit_t2g_b_h_lite]">
         <num>1.1.0 release</num>
         <commit>release-v1.1.0</commit>
       </version>
@@ -31579,7 +31579,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbe,t2gbh_lite,t2gc2d]">
     <name>PDMA 1D Transfer</name>
     <id>mtb-example-ce243222-pdma-mem-to-mem</id>
     <category>Peripherals</category>
@@ -31588,11 +31588,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243222-pdma-mem-to-mem/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>t2gc2d</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_lite]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
       </version>
@@ -31617,7 +31617,7 @@
       </version>
     </versions>
   </app>
-  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh_lite,t2gc2d]">
+  <app keywords="t2gc2d" req_capabilities_v2="[t2gbh_lite,t2gc2d,t2gbe]">
     <name>PDMA 1D memory to peripheral transfer</name>
     <id>mtb-example-ce243362-pdma-mem-to-peri</id>
     <category>Peripherals</category>
@@ -31626,11 +31626,11 @@
     <br><br>For more details, see the <a href="https://github.com/Infineon/mtb-example-ce243362-pdma-mem-to-peri/blob/master/README.md">README on GitHub</a>.]]></description>
     <req_capabilities>t2gc2d uart</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_lite]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
       </version>
-      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite]">
+      <version flow_version="2.0" tools_min_version="3.8.0" req_capabilities_per_version_v2="[bsp_gen5,bsp_gen6] [kit_t2g_b_h_lite,kit_t2g_c_2d_6m_lite,kit_t2g_c_2d_4m_lite,kit_t2g_b_h_16m_lite,kit_t2g_b_e_lite]">
         <num>1.0.1 release</num>
         <commit>release-v1.0.1</commit>
       </version>
